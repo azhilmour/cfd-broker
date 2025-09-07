@@ -13,6 +13,7 @@
   "dependencies": {
     "@repo/ui": "*",
     "next": "^15.5.0",
+    "nodemailer": "^7.0.6",
     "react": "^19.1.0",
     "react-dom": "^19.1.0"
   },
@@ -20,6 +21,7 @@
     "@repo/eslint-config": "*",
     "@repo/typescript-config": "*",
     "@types/node": "^22.15.3",
+    "@types/nodemailer": "^7.0.1",
     "@types/react": "19.1.0",
     "@types/react-dom": "19.1.1",
     "eslint": "^9.34.0",
